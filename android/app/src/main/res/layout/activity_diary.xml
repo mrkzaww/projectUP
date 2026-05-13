@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/main_bg_default"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Метео-дневник"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary_soft"
+        android:textSize="26sp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnBackHomeDiary"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="8dp"
+        android:text="На главную" />
+
+    <RadioGroup
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp">
+
+        <RadioButton
+            android:id="@+id/rbGood"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Хорошо"
+            android:textColor="@color/text_primary_soft"
+            android:textSize="17sp" />
+
+        <RadioButton
+            android:id="@+id/rbNormal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Нормально"
+            android:textColor="@color/text_primary_soft"
+            android:textSize="17sp" />
+
+        <RadioButton
+            android:id="@+id/rbBad"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Плохо"
+            android:checked="true"
+            android:textColor="@color/text_primary_soft"
+            android:textSize="17sp" />
+    </RadioGroup>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Симптомы:"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary_soft"
+        android:textSize="17sp"
+        android:layout_marginTop="10dp"/>
+
+    <CheckBox android:id="@+id/cbHeadache" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Головная боль" android:textSize="16sp" android:textColor="@color/text_primary_soft"/>
+    <CheckBox android:id="@+id/cbSleepy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Сонливость" android:textSize="16sp" android:textColor="@color/text_primary_soft"/>
+    <CheckBox android:id="@+id/cbFatigue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Усталость" android:textSize="16sp" android:textColor="@color/text_primary_soft"/>
+    <CheckBox android:id="@+id/cbJoints" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Боли в суставах" android:textSize="16sp" android:textColor="@color/text_primary_soft"/>
+    <CheckBox android:id="@+id/cbIrritable" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Раздражительность" android:textSize="16sp" android:textColor="@color/text_primary_soft"/>
+    <CheckBox android:id="@+id/cbPressure" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Скачки давления" android:textSize="16sp" android:textColor="@color/text_primary_soft"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSaveDiary"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="8dp"
+        android:text="Сохранить запись"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/diaryRecycler"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="10dp"/>
+</LinearLayout>

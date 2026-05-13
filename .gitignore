@@ -1,0 +1,26 @@
+# Android / Gradle
+*.iml
+.gradle/
+**/build/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.ap_
+*.aab
+
+# Compiled / IDE output (do not commit)
+out/
+*.class
+
+# Local machine
+local.properties
+**/local.properties
+
+# IDE
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

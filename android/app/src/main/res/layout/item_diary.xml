@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="14dp"
+        android:background="@color/card_bg_soft">
+
+        <TextView
+            android:id="@+id/itemTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            android:text="--.--.---- --:--"
+            android:textColor="@color/text_primary_soft"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/itemWellbeing"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Самочувствие: --"
+            android:textColor="@color/text_secondary_soft"
+            android:textSize="15sp" />
+
+        <TextView
+            android:id="@+id/itemSymptoms"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="Симптомы: --"
+            android:textColor="@color/text_secondary_soft"
+            android:textSize="15sp" />
+
+        <TextView
+            android:id="@+id/itemWeather"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="Погода: --"
+            android:textColor="@color/text_secondary_soft"
+            android:textSize="15sp" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

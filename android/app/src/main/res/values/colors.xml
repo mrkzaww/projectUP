@@ -1,0 +1,18 @@
+<resources>
+    <color name="seed">#8FA8C8</color>
+    <!-- Мягкая палитра для метеочувствительных пользователей (постановка / отчёт) -->
+    <color name="main_bg_default">#EAF4EF</color>
+    <color name="risk_bg_low">#DDF3E6</color>
+    <color name="risk_bg_medium">#FFF3D6</color>
+    <color name="risk_bg_high">#F7E0E0</color>
+    <color name="risk_legend_low">#C4E8D4</color>
+    <color name="risk_legend_medium">#FFE8B3</color>
+    <color name="risk_legend_high">#EBC4C4</color>
+    <color name="text_primary_soft">#2A3842</color>
+    <color name="text_secondary_soft">#4A5C68</color>
+    <color name="insight_bg_soft">#E8EEF8</color>
+    <color name="insight_text_soft">#2C4158</color>
+    <color name="disclaimer_bg">#EDF0F3</color>
+    <color name="disclaimer_text">#5A6570</color>
+    <color name="card_bg_soft">#FAFCFB</color>
+</resources>
